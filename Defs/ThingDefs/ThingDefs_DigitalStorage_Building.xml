@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="ShelfBase">
+        <defName>DigitalStorage</defName>
+        <label>digital storage</label>
+
+        <thingClass>DigitalStorage.Building_DigitalStorage</thingClass>
+
+        <graphicData>
+            <texPath>Things/Building/Mech/ActivatorProximity</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(1,1)</drawSize>
+        </graphicData>
+
+        <size>(1,1)</size>
+
+        <building>
+            <storageGroupTag>Shelf</storageGroupTag>
+            <fixedStorageSettings>
+                <filter>
+                    <disallowNotEverStorable>true</disallowNotEverStorable>
+                    <categories>
+                        <li>Root</li>
+                    </categories>
+                    <disallowedCategories>
+                        <li>Corpses</li>
+                    </disallowedCategories>
+                </filter>
+            </fixedStorageSettings>
+            <defaultStorageSettings>
+                <priority>Preferred</priority>
+                <filter>
+                <categories>
+                    <li>Foods</li>
+                    <li>Manufactured</li>
+                    <li>ResourcesRaw</li>
+                    <li>Items</li>
+                    <li>Weapons</li>
+                    <li>Apparel</li>
+                    <li>BodyParts</li>
+                </categories>
+                </filter>
+            </defaultStorageSettings>
+            <maxItemsInCell>100000</maxItemsInCell>
+        </building>
+        
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints> 
+            <Mass>8</Mass>
+            <WorkToBuild>500</WorkToBuild>
+            <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">5</StyleDominance>
+        </statBases>
+
+        <costList>
+            <Steel>100</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+
+        <researchPrerequisites>
+            <li>MicroelectronicsBasics</li>
+        </researchPrerequisites>
+
+        <designationCategory>Structure</designationCategory>
+
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+        </comps>
+
+        <inspectorTabs>
+            <li>DigitalStorage.ITab_DigitalStorage</li>
+        </inspectorTabs>
+    </ThingDef>
+
+</Defs>
